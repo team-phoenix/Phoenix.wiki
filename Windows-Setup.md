@@ -1,5 +1,7 @@
 # DRAFT
 
+Note: This guide assumes you will use Qt Creator to build and install anything involving CMake, including Phoenix and its CMake-compatable dependencies.
+
 ### Dependencies
 - Windows Vista x64 or better (we develop on Windows 10 Anniversary)
 - [Microsoft Visual Studio Community Edition 2015](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) (or better)
