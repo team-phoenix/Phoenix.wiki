@@ -25,7 +25,7 @@ Make a folder somewhere that will hold your compiled libraries and header files.
 ### Qt Creator setup (from the Build & Run section)
 1. Create a duplicate of the default kit
 1. Make sure CMake is detected
-1. Edit your environment to look something like this:
+1. Edit your environment to look something like this. Note which have front slashes and which have back slashes:
     ```
 CMAKE_INSTALL_PREFIX=C:/Users/athairus/Documents/Prefix/x86_64-vc140
 PATH=C:\Users\athairus\Documents\Prefix\x86_64-vc140\bin;C:\gstreamer\1.0\x86_64\bin;${PATH}
