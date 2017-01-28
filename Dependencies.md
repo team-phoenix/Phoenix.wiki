@@ -10,19 +10,19 @@ At this time Phoenix is only targeted towards 64-bit OSes. 32-bit builds may wor
 _NOTE: The build files for this project assume you will install MSYS2 to the default location, `C:\msys64`. You'll have to edit the various .pro files in this project if you install it somewhere else!_
 - Update MSYS2 (Use MSYS2 shell)
 ```bash 
-update-core
+pacman -Syu
 ```
 
   - Close and reopen the shell if any packages were updated by that command. Next,
 
 
 ```bash 
-pacman -Su
+pacman -Syu
 ```
 - Install dependencies and utilities (Use MSYS2 shell)
    
 ```bash 
-pacman -S git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make
+pacman -S --needed git mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-qt-creator mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-clang make
 ```
 
 ## OS X
