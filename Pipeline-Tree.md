@@ -3,9 +3,9 @@
 # Node API
 To make Phoenix's backend efficient and to facilitate rapid iteration an internal API was developed called the Node API. Each `Node` is considered a flexible building block that, together with other `Nodes`, create a pipeline tree. 
 
-The API itself is fairly simple. There are two pairs of signals/slots: a fast and slow pair. The fast pair `dataIn/dataOut` pass pointers around with mutexes (along with an enum `DataType`) to allow for thread-safe access to buffers between nodes without having to heap-allocate anything *per-heartbeat*. The slow pair `commandIn/commandOut` use `QVariant` to hold information along with an enum `Command`, meant to be easier to work with.
+The API itself is fairly simple. There are two pairs of signals/slots: a fast and slow pair. The fast pair `dataIn/dataOut` pass pointers around with mutexes (along with an enum `DataType`) to allow for thread-safe access to buffers owned by other nodes without having to per-heartbeat heap allocation. The slow pair `commandIn/commandOut` use `QVariant`s to hold information along with an enum `Command`. This is designed to be easier to work with at the cost of performance (how much has not been measured yet).
 
-The most important command is `Heartbeat`. This command will originate from either `PhoenixWindow` or `MicroTimer` at a default rate of 60Hz.
+The most important command is `Heartbeat`. This command will originate from either `PhoenixWindow` or `MicroTimer` at a rate of around 60Hz (ex. 59.94Hz). The core determines the final amount once a game is loaded.
 
 # The Pipeline Tree
 A collection of `Nodes` connected together form a pipeline tree. Note that this is a proper tree and not just a DAG. The only constant is that the root of the pipeline tree must be `GameConsole`. The pipeline in use when a game is not running is called the *default pipeline*. When a game is running, this is swapped out (by disconnecting then reconnecting `Nodes`) with a different pipeline known as a *dynamic pipeline*.
