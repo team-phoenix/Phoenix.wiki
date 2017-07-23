@@ -4,7 +4,7 @@
 [[Surface Pro Guide|Surface-Pro-Book-Guide]]
 
 ## Developers
-`master` branch
+`master` Branch
 - [[Windows Setup|Windows-Setup]]
 - [[Create a new element|Create-a-new-element]]
 
