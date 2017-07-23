@@ -4,7 +4,7 @@
 [[Surface Pro Guide|Surface-Pro-Book-Guide]]
 
 ## Developers
-GStreamer (current)
+`master` branch
 - [[Windows Setup|Windows-Setup]]
 - [[Create a new element|Create-a-new-element]]
 
