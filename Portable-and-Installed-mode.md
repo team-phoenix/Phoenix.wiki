@@ -1,5 +1,5 @@
 # Runtime
-Phoenix will either work in "portable" or "installed" mode based on the presence of a file called `PHOENIX-PORTABLE` in the same folder as the executable. If it exists, run in portable mode. If not, run in installed mode.
+Phoenix will either work in "portable" or "installed" mode based on the presence of a file called `PHOENIX-PORTABLE` in the same folder as the executable. If it exists, Phoenix will run in portable mode. If not, run in installed mode.
 
 # Building
 
