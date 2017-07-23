@@ -8,10 +8,12 @@
 - [[Windows Setup|Windows-Setup]]
 - ~~[[Create a new element|Create-a-new-element]]~~
 
-Build Guide (obsolete)
-- ~~[[Dependencies|Dependencies]]~~
-- ~~[[Building|Building]]~~
-- [[Portable and Installed mode|Portable-and-Installed-mode]]
-
 [[Architectural overview|Phoenix-Architecture]]
 - [[Pipeline tree|Pipeline-tree]]
+- [[Portable and Installed mode|Portable-and-Installed-mode]]
+
+~~Build Guide (obsolete)~~
+- ~~[[Dependencies|Dependencies]]~~
+- ~~[[Building|Building]]~~
+
+
