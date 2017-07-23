@@ -6,7 +6,7 @@
 ## Developers
 `master` Branch
 - [[Windows Setup|Windows-Setup]]
-- [[Create a new element|Create-a-new-element]]
+- ~~[[Create a new element|Create-a-new-element]]~~
 
 Build Guide (obsolete)
 - ~~[[Dependencies|Dependencies]]~~
